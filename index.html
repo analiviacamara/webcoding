@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food & Place Reviews — Compartilhe e descubra</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">FP</div>
+      <div>
+        <h1>Food & Place Reviews</h1>
+        <div style="font-size:13px;opacity:0.9">Encontre, compartilhe e salve seus lugares favoritos</div>
+      </div>
+    </div>
+    <div id="header-controls"></div>
+  </header>
+
+  <main class="container">
+    <div class="layout">
+      <!-- Left: User / Login -->
+      <aside class="left">
+        <div class="card" id="auth-card">
+          <div id="auth-area"></div>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="card">
+          <h3>Pesquisar</h3>
+          <div class="search">
+            <input id="search-input" placeholder="Procure por local, comida ou autor" />
+            <button id="search-btn">Buscar</button>
+          </div>
+          <div>
+            <strong>Filtros rápidos:</strong>
+            <div style="margin-top:8px">
+              <button class="pill" data-cat="">Todos</button>
+              <button class="pill" data-cat="restaurante">Restaurante</button>
+              <button class="pill" data-cat="cafe">Café</button>
+              <button class="pill" data-cat="bar">Bar</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Center: Reviews feed -->
+      <section>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <h2>Feed de reviews</h2>
+            <div class="muted small">Salve reviews que gostar e curta!</div>
+          </div>
+
+          <div class="notice">Dica: você pode fazer cadastro localmente (usando seu navegador). Este demo salva tudo no seu dispositivo.</div>
+
+          <!-- Create review box -->
+          <div id="create-box" class="card" style="margin-bottom:12px">
+            <h3>Novo review</h3>
+            <div id="create-area"></div>
+          </div>
+
+          <div id="reviews-list"></div>
+        </div>
+      </section>
+
+      <!-- Right: Profile preview / Saved -->
+      <aside class="right">
+        <div class="card" id="profile-card">
+          <h3>Perfil</h3>
+          <div id="profile-area"></div>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="card">
+          <h3>Salvos</h3>
+          <div id="saved-list" class="muted small">Nenhum salvo ainda</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    Criado para demonstração — funciona 100% em HTML/JS (armazenamento local). Não use para dados sensíveis.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
